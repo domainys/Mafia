@@ -18,6 +18,9 @@ node server.js
 
 ## الملفات
 
+
+https://itsmafia.vercel.app/
+
 - `index.html` و`css/style.css`: الواجهة والتصميم المتجاوب.
 - `js/`: محرك اللعبة، توليد القضايا، وتدفق الشاشات.
 - `data/cases.json`: قاعدة القضايا الكاملة.
