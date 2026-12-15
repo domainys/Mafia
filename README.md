@@ -1,2 +1,25 @@
-# Mafia
-An Arabic pass-the-phone mystery game for 4–10 players. Investigate fictional crimes, uncover clues, and identify the hidden Mafia through discussion and deduction.
+# مافيا
+
+لعبة تحقيق جماعية عربية تعمل على جهاز واحد، من دون تثبيت حزم.
+
+## التشغيل
+
+تحتاج إلى Node.js:
+
+```sh
+node server.js
+```
+
+ثم افتح `http://localhost:8000` في المتصفح. لإعادة بناء قاعدة القضايا بعد تعديل البذور، شغّل `node scripts/build-cases.js`. للتحقق من المحرك والبيانات، شغّل `node --test`.
+
+## النشر على Vercel
+
+المشروع واجهة ثابتة؛ لا تشغّل `server.js` على Vercel. استورد المستودع من GitHub، واختر **Other** كإطار العمل، واترك أمر التثبيت وأمر البناء فارغين، واجعل **Output Directory** هو `.` (مجلد المشروع الذي يحتوي `index.html`) ثم اضغط **Deploy**. تأكد أن `data/cases.json` موجود في المستودع. بعد ذلك يعيد Vercel النشر تلقائياً مع كل دفع إلى الفرع المرتبط.
+
+## الملفات
+
+- `index.html` و`css/style.css`: الواجهة والتصميم المتجاوب.
+- `js/`: محرك اللعبة، توليد القضايا، وتدفق الشاشات.
+- `data/cases.json`: قاعدة القضايا الكاملة.
+- `data/case-seeds.json`: بذور القصص المستخدمة لبناء القاعدة.
+- `tests/`: اختبارات المحرك والبيانات.

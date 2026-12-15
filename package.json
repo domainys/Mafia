@@ -1,0 +1,11 @@
+{
+  "name": "mafia-arabic-detective-game",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:data": "node scripts/build-cases.js",
+    "start": "node server.js",
+    "test": "node --test"
+  }
+}
