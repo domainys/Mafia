@@ -128,7 +128,7 @@ function setupView() {
         <div class="section-heading"><h2>اللاعبون</h2><span class="counter">${arabicNumber(state.players.length)} / ١٠</span></div>
         <label class="field-label" for="player-name">أضيفوا اسمًا</label>
         <form class="input-row" data-form="add-player">
-          <input class="input" id="player-name" name="name" maxlength="24" autocomplete="off" placeholder="مثال: ليان" aria-label="اسم اللاعب">
+          <input class="input" id="player-name" name="name" maxlength="24" autocomplete="off" placeholder="مثال: أحمد" aria-label="اسم اللاعب">
           <button class="button small" type="submit" ${state.players.length >= 10 ? "disabled" : ""}>إضافة</button>
         </form>
         <p class="error-text" id="setup-error" role="status"></p>
